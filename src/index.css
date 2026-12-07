@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-stadium-night: #060c09;
+  --bg-stadium-panel: #0b1611;
+  --bg-stadium-elevated: #11221a;
+  --bg-pitch-dark: #0a3622;
+  --bg-pitch-light: #0f472d;
+  --pitch-chalk-line: rgba(240, 253, 244, 0.28);
+  --text-chalk: #f2f7f4;
+  --text-chalk-muted: #9bb5a6;
+  --champ-gold: #f59e0b;
+  --champ-crimson: #e11d48;
+  --chall-cyan: #06b6d4;
+  --chall-cobalt: #2563eb;
+  --turf-pass: #10b981;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg-stadium-night);
+  color: var(--text-chalk);
+  font-family: "Plus Jakarta Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.12), transparent 38%),
+    linear-gradient(180deg, #060c09 0%, #08130e 52%, #050a07 100%);
+  background-attachment: fixed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--champ-gold);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pitch-turf-stripes {
+  background-color: var(--bg-pitch-dark);
+  background-image: repeating-linear-gradient(
+    180deg,
+    #09321f 0px,
+    #09321f 38px,
+    #0e4229 38px,
+    #0e4229 76px
+  );
+}
+
+.stadium-grid-overlay {
+  background-size: 32px 32px;
+  background-image:
+    linear-gradient(to right, rgba(240, 253, 244, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(240, 253, 244, 0.03) 1px, transparent 1px);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(6, 12, 9, 0.6);
+  border-radius: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(16, 185, 129, 0.35);
+  border-radius: 6px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.douyin-stage-frame {
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.92), 0 0 24px rgba(16, 185, 129, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

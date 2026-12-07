@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <radialGradient id="turf" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" style="stop-color:#348c31;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a6e26;stop-opacity:1" />
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#fff" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#turf)" />
+  <g stroke="#fff" stroke-width="2" fill="none">
+    <path d="M 20 20 L 380 20 L 380 220 L 20 220 Z" />
+    <path d="M 200 20 L 200 220" />
+    <circle cx="200" cy="120" r="40" />
+    <circle cx="200" cy="120" r="3" fill="#fff" />
+    <path d="M 20 60 L 60 60 L 60 180 L 20 180" />
+    <path d="M 380 60 L 340 60 L 340 180 L 380 180" />
+    <path d="M 60 90 L 80 90 L 80 150 L 60 150" />
+    <path d="M 340 90 L 320 90 L 320 150 L 340 150" />
+    <path d="M 60 120 M 60 105 A 25 25 0 0 1 60 135" />
+    <path d="M 340 120 M 340 105 A 25 25 0 0 0 340 135" />
+  </g>
+  <text x="200" y="15" fill="#fff" font-family="Rajdhani, sans-serif" font-size="12" text-anchor="middle" font-weight="bold">FORMATION 4-3-3</text>
+  <g fill="#ff4c4c" stroke="#fff" stroke-width="1">
+    <circle cx="50" cy="120" r="8" /><text x="50" y="124" fill="#fff" font-family="Rajdhani, sans-serif" font-size="10" text-anchor="middle">1</text>
+    <circle cx="110" cy="80" r="8" /><text x="110" y="84" fill="#fff" font-family="Rajdhani, sans-serif" font-size="10" text-anchor="middle">2</text>
+    <circle cx="110" cy="160" r="8" /><text x="110" y="164" fill="#fff" font-family="Rajdhani, sans-serif" font-size="10" text-anchor="middle">3</text>
+    <circle cx="170" cy="120" r="8" /><text x="170" y="124" fill="#fff" font-family="Rajdhani, sans-serif" font-size="10" text-anchor="middle">4</text>
+    <circle cx="230" cy="60" r="8" /><text x="230" y="64" fill="#fff" font-family="Rajdhani, sans-serif" font-size="10" text-anchor="middle">5</text>
+  </g>
+  <g fill="#00dada" stroke="#fff" stroke-width="1">
+    <circle cx="350" cy="120" r="8" /><text x="350" y="124" fill="#fff" font-family="Rajdhani, sans-serif" font-size="10" text-anchor="middle">GK</text>
+    <circle cx="290" cy="80" r="8" /><text x="290" y="84" fill="#fff" font-family="Rajdhani, sans-serif" font-size="10" text-anchor="middle">2</text>
+    <circle cx="290" cy="160" r="8" /><text x="290" y="164" fill="#fff" font-family="Rajdhani, sans-serif" font-size="10" text-anchor="middle">3</text>
+  </g>
+  <g stroke="#fff" stroke-width="2" fill="none" stroke-dasharray="5,5" marker-end="url(#arrow)">
+    <path d="M 50 120 Q 80 100, 110 80" stroke-dasharray="5,5" />
+    <path d="M 170 120 C 200 150, 230 150, 260 120" />
+    <path d="M 230 60 Q 260 90, 290 80" />
+  </g>
+</svg>

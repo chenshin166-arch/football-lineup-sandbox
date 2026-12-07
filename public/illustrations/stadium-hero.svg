@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#020617;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="turfGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#15803d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#166534;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="spotlightGlow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" style="stop-color:#fefce8;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#fefce8;stop-opacity:0" />
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Sky and Stadium Structure background -->
+  <rect width="1600" height="400" fill="url(#skyGrad)" />
+  
+  <!-- Distant Stands -->
+  <path d="M0,220 C400,180 1200,180 1600,220 L1600,300 L0,300 Z" fill="#0f172a" />
+  <path d="M0,230 C400,200 1200,200 1600,230 L1600,290 L0,290 Z" fill="#1e293b" opacity="0.5"/>
+
+  <!-- Pitch (Turf Stripes) -->
+  <rect x="0" y="280" width="1600" height="120" fill="url(#turfGrad)" />
+  <g id="stripes">
+    <rect x="0" y="280" width="100" height="120" fill="#166534" opacity="0.3"/>
+    <rect x="200" y="280" width="100" height="120" fill="#166534" opacity="0.3"/>
+    <rect x="400" y="280" width="100" height="120" fill="#166534" opacity="0.3"/>
+    <rect x="600" y="280" width="100" height="120" fill="#166534" opacity="0.3"/>
+    <rect x="800" y="280" width="100" height="120" fill="#166534" opacity="0.3"/>
+    <rect x="1000" y="280" width="100" height="120" fill="#166534" opacity="0.3"/>
+    <rect x="1200" y="280" width="100" height="120" fill="#166534" opacity="0.3"/>
+    <rect x="1400" y="280" width="100" height="120" fill="#166534" opacity="0.3"/>
+  </g>
+
+  <!-- Pitch Lines (Perspective) -->
+  <g stroke="#f8fafc" stroke-width="2" fill="none" opacity="0.6">
+    <!-- Touchline/Goal Line frame -->
+    <path d="M100,390 L1500,390 L1300,290 L300,290 Z" />
+    <!-- Halfway Line -->
+    <line x1="800" y1="290" x2="800" y2="390" />
+    <!-- Center Circle -->
+    <ellipse cx="800" cy="340" rx="60" ry="25" />
+    <!-- Penalty Areas -->
+    <path d="M100,390 L250,390 L350,290 L300,290 Z" /> <!-- Left PA part -->
+    <path d="M1500,390 L1350,390 L1250,290 L1300,290 Z" /> <!-- Right PA part -->
+  </g>
+
+  <!-- Stadium Roof and Spotlights -->
+  <path d="M0,0 L1600,0 L1600,100 C1200,50 400,50 0,100 Z" fill="#334155" />
+  <g id="spotlights" filter="glow">
+    <circle cx="200" cy="60" r="15" fill="#fefce8" />
+    <circle cx="200" cy="60" r="40" fill="url(#spotlightGlow)" />
+    
+    <circle cx="500" cy="45" r="15" fill="#fefce8" />
+    <circle cx="500" cy="45" r="40" fill="url(#spotlightGlow)" />
+    
+    <circle cx="800" cy="40" r="15" fill="#fefce8" />
+    <circle cx="800" cy="40" r="40" fill="url(#spotlightGlow)" />
+
+    <circle cx="1100" cy="45" r="15" fill="#fefce8" />
+    <circle cx="1100" cy="45" r="40" fill="url(#spotlightGlow)" />
+    
+    <circle cx="1400" cy="60" r="15" fill="#fefce8" />
+    <circle cx="1400" cy="60" r="40" fill="url(#spotlightGlow)" />
+  </g>
+  
+  <!-- Tactical Formation Nodes (Champion - 4-3-3 example) -->
+  <g transform="translate(100, 200)" filter="glow">
+    <!-- Connection Lines -->
+    <g stroke="#bef264" stroke-width="1.5" stroke-dasharray="4 4">
+        <line x1="100" y1="140" x2="220" y2="100" /> <!-- GK to CB -->
+        <line x1="220" y1="100" x2="350" y2="100" /> <!-- CB to DM -->
+        <line x1="350" y1="100" x2="480" y2="100" /> <!-- DM to FW -->
+    </g>
+    <!-- Nodes -->
+    <circle cx="100" cy="140" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- GK -->
+    
+    <circle cx="220" cy="60" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- DF -->
+    <circle cx="220" cy="100" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- DF -->
+    <circle cx="220" cy="140" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- DF -->
+    <circle cx="220" cy="180" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- DF -->
+    
+    <circle cx="350" cy="60" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- MF -->
+    <circle cx="350" cy="100" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- MF -->
+    <circle cx="350" cy="140" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- MF -->
+
+    <circle cx="480" cy="60" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- FW -->
+    <circle cx="480" cy="100" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- FW -->
+    <circle cx="480" cy="140" r="8" fill="#bef264" stroke="#a3e635" stroke-width="2" /> <!-- FW -->
+  </g>
+  
+    <!-- Tactical Formation Nodes (Challenger - 3-5-2 example) -->
+  <g transform="translate(1000, 200)" filter="glow">
+    <!-- Connection Lines -->
+    <g stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="4 4">
+        <line x1="500" y1="140" x2="380" y2="100" /> <!-- GK to CB -->
+    </g>
+    <!-- Nodes -->
+    <circle cx="500" cy="140" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- GK -->
+    
+    <circle cx="380" cy="60" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- DF -->
+    <circle cx="380" cy="100" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- DF -->
+    <circle cx="380" cy="140" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- DF -->
+    
+    <circle cx="250" cy="40" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- MF -->
+    <circle cx="250" cy="70" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- MF -->
+    <circle cx="250" cy="100" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- MF -->
+    <circle cx="250" cy="130" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- MF -->
+    <circle cx="250" cy="160" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- MF -->
+
+    <circle cx="120" cy="80" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- FW -->
+    <circle cx="120" cy="120" r="8" fill="#22d3ee" stroke="#06b6d4" stroke-width="2" /> <!-- FW -->
+  </g>
+
+</svg>

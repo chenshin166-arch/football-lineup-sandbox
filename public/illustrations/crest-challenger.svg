@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0" />
+      <stop offset="50%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="cobalt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="bolt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9" />
+      <stop offset="50%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <polygon points="120,12 216,44 196,158 120,228 44,158 24,44" fill="url(#metal)" stroke="#06b6d4" stroke-width="3" />
+  <polygon points="120,12 216,44 202,54 120,26" fill="#f8fafc" opacity="0.4" />
+  <polygon points="120,228 44,158 58,148 120,210" fill="#0f172a" opacity="0.6" />
+  <polygon points="120,26 202,54 184,150 120,210 56,150 38,54" fill="url(#cobalt)" stroke="#38bdf8" stroke-width="1.5" />
+  <polyline points="75,65 120,45 165,65" fill="none" stroke="#22d3ee" stroke-width="4" opacity="0.5" />
+  <polyline points="85,80 120,62 155,80" fill="none" stroke="#22d3ee" stroke-width="3" opacity="0.3" />
+  <polygon points="55,40 115,105 95,115 185,200 125,135 145,125" fill="url(#bolt)" stroke="#cffafe" stroke-width="1.5" />
+  <polygon points="185,40 125,105 145,115 55,200 115,135 95,125" fill="url(#bolt)" stroke="#cffafe" stroke-width="1.5" />
+  <circle cx="120" cy="122" r="36" fill="#0f172a" stroke="#22d3ee" stroke-width="3" />
+  <circle cx="120" cy="122" r="32" fill="#f8fafc" />
+  <polygon points="120,106 135,117 129,134 111,134 105,117" fill="#0f172a" />
+  <g stroke="#0f172a" stroke-width="3" stroke-linecap="round">
+    <line x1="120" y1="106" x2="120" y2="90" />
+    <line x1="135" y1="117" x2="150" y2="110" />
+    <line x1="129" y1="134" x2="140" y2="148" />
+    <line x1="111" y1="134" x2="100" y2="148" />
+    <line x1="105" y1="117" x2="90" y2="110" />
+  </g>
+  <path d="M110,92 L120,96 L130,92 M146,104 L145,114 L152,120 M144,142 L134,143 L130,152 M96,142 L106,143 L110,152 M94,104 L95,114 L88,120" fill="#0f172a" stroke="#0f172a" stroke-width="2" />
+  <circle cx="120" cy="122" r="36" fill="none" stroke="#67e8f9" stroke-width="2" stroke-dasharray="10 6" />
+</svg>
